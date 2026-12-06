@@ -16,6 +16,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Deploy key: the main ruleset lets only deploy keys push directly, and GitHub
+          # Actions cannot bypass rulesets on a personal account.
+          ssh-key: ${{ secrets.STATUS_DEPLOY_KEY }}
       # stdlib only - the runner's python3 is enough, no setup or pip install
       - run: python3 scripts/make_projects_svg.py
       - uses: stefanzweifel/git-auto-commit-action@v5
