@@ -13,8 +13,9 @@ ROWS = [
                 "Design systems (Atomic Design)", "Self-hosting & deployments",
                 "Networking fundamentals"]),
     ("Methods", ["Scrum, Kanban, Clean Code"]),
-    ("Training", ["Requirements Engineering (IREB)", "Digital Accessibility (UX/UI)",
-                  "Design Thinking, React Deep Dive", "Agile & Project Management"]),
+    ("Training", ["ISTQB Certified Tester (Foundation)", "Requirements Engineering (IREB)",
+                  "Digital Accessibility (UX/UI)", "Design Thinking, React Deep Dive",
+                  "Agile & Project Management"]),
     ("Lang", ["German, English"]),
 ]
 # Plain punctuation only on the profile: no dashes, no middle dots.
@@ -23,7 +24,7 @@ CARD_W = 482
 PAD = 22
 VAL_X = 96
 FONT_SIZE = 15
-LINE = 25  # px between lines
+LINE = 23  # px between lines
 GAP = 6  # extra px before each new key
 STEP = 0.07  # seconds between line reveals
 
